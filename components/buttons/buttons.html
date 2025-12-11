@@ -1,0 +1,277 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Buttons Showcase</title>
+
+    <!-- Font -->
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Bebas+Neue&family=DM+Sans:ital,opsz,wght@0,9..40,100..1000;1,9..40,100..1000&display=swap"
+      rel="stylesheet"
+    />
+
+    <!-- Icon -->
+    <link
+      rel="stylesheet"
+      href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.11.3/font/bootstrap-icons.min.css"
+    />
+
+    <!-- Your CSS -->
+    <link rel="stylesheet" href="./buttons.css" />
+  </head>
+  <body>
+    <section class="btn-demo">
+      <h2 class="btn-demo__title">Button Components</h2>
+
+      <!-- SOLID BUTTONS -->
+      <h3 class="btn-demo__subtitle">Size, Style & Color</h3>
+      <div class="btn-demo__group">
+        <!-- BASIC SOLID -->
+        <button class="btn btn--primary btn--xs">Primary XS</button>
+        <button class="btn btn--primary btn--sm">Primary SM</button>
+        <button class="btn btn--primary btn--md">Primary MD</button>
+        <button class="btn btn--primary btn--lg">Primary LG</button>
+        <button class="btn btn--primary btn--xl">Primary XL</button>
+        <button class="btn btn--primary btn--xxl">Primary XXL</button>
+
+        <!-- COLOR VARIANTS -->
+        <button class="btn btn--secondary btn--md">Secondary</button>
+        <button class="btn btn--danger btn--md">Danger</button>
+        <button class="btn btn--warning btn--md">Warning</button>
+        <button class="btn btn--info btn--md">Info</button>
+        <button class="btn btn--success btn--md">Success</button>
+        <button class="btn btn--dark btn--md">Dark</button>
+        <button class="btn btn--light btn--md">Light</button>
+        <button class="btn btn--violet btn--md">Violet</button>
+
+        <!-- OUTLINE VARIANTS -->
+        <button class="btn btn--outline btn--primary-outline btn--md">
+          Outline Primary
+        </button>
+        <button class="btn btn--outline btn--secondary-outline btn--md">
+          Outline Secondary
+        </button>
+        <button class="btn btn--outline btn--danger-outline btn--md">
+          Outline Danger
+        </button>
+        <button class="btn btn--outline btn--dark-outline btn--md">
+          Outline Dark
+        </button>
+
+        <!-- GHOST -->
+        <button class="btn btn--ghost btn--primary-ghost btn--md">
+          Ghost Primary
+        </button>
+        <button class="btn btn--ghost btn--danger-ghost btn--md">
+          Ghost Danger
+        </button>
+        <button class="btn btn--ghost btn--dark-ghost btn--md">
+          Ghost Dark
+        </button>
+
+        <!-- SOFT (background soft) -->
+        <button class="btn btn--soft btn--primary-soft btn--md">
+          Soft Primary
+        </button>
+        <button class="btn btn--soft btn--danger-soft btn--md">
+          Soft Danger
+        </button>
+        <button class="btn btn--soft btn--violet-soft btn--md">
+          Soft Violet
+        </button>
+
+        <!-- GRADIENT -->
+        <button class="btn btn--gradient btn--gradient-blue btn--md">
+          Gradient Blue
+        </button>
+        <button class="btn btn--gradient btn--gradient-violet btn--md">
+          Gradient Violet
+        </button>
+        <button class="btn btn--gradient btn--gradient-fire btn--md">
+          Gradient Fire
+        </button>
+      </div>
+
+      <h3 class="btn-demo__subtitle">Buttons with Icon</h3>
+      <div class="btn-demo__group">
+        <!-- ICON LEFT (SOLID) -->
+        <button class="btn-icon btn-icon--primary btn-icon--md">
+          <i class="bi bi-plus-lg"></i>
+          Add Item
+        </button>
+
+        <button class="btn-icon btn-icon--secondary btn-icon--md">
+          <i class="bi bi-pencil"></i>
+          Edit
+        </button>
+
+        <button class="btn-icon btn-icon--danger btn-icon--md">
+          <i class="bi bi-trash"></i>
+          Delete
+        </button>
+
+        <button class="btn-icon btn-icon--success btn-icon--md">
+          <i class="bi bi-check-circle"></i>
+          Confirm
+        </button>
+
+        <button class="btn-icon btn-icon--dark btn-icon--md">
+          <i class="bi bi-download"></i>
+          Download
+        </button>
+
+        <!-- ICON RIGHT -->
+        <button class="btn-icon btn-icon--primary btn-icon--md btn-icon--right">
+          Next
+          <i class="bi bi-arrow-right"></i>
+        </button>
+
+        <button
+          class="btn-icon btn-icon--secondary btn-icon--md btn-icon--right"
+        >
+          Continue
+          <i class="bi bi-chevron-right"></i>
+        </button>
+
+        <!-- ICON ONLY (CIRCLE) -->
+        <button class="btn-icon-only btn-icon-only--primary btn-icon-only--md">
+          <i class="bi bi-heart"></i>
+        </button>
+
+        <button class="btn-icon-only btn-icon-only--dark btn-icon-only--md">
+          <i class="bi bi-gear"></i>
+        </button>
+
+        <button class="btn-icon-only btn-icon-only--danger btn-icon-only--md">
+          <i class="bi bi-trash"></i>
+        </button>
+
+        <!-- ICON ONLY (SQUARE) -->
+        <button
+          class="btn-icon-only btn-icon-only--square btn-icon-only--secondary btn-icon-only--md"
+        >
+          <i class="bi bi-envelope"></i>
+        </button>
+
+        <button
+          class="btn-icon-only btn-icon-only--square btn-icon-only--primary btn-icon-only--md"
+        >
+          <i class="bi bi-star"></i>
+        </button>
+
+        <!-- SOFT BUTTON WITH ICON -->
+        <button class="btn-icon-soft btn-icon-soft--primary btn-icon-soft--md">
+          <i class="bi bi-info-circle"></i>
+          Info
+        </button>
+
+        <button class="btn-icon-soft btn-icon-soft--violet btn-icon-soft--md">
+          <i class="bi bi-lightning"></i>
+          Boost
+        </button>
+
+        <!-- GHOST BUTTON WITH ICON -->
+        <button
+          class="btn-icon-ghost btn-icon-ghost--primary btn-icon-ghost--md"
+        >
+          <i class="bi bi-plus-circle"></i>
+          Add Field
+        </button>
+
+        <button class="btn-icon-ghost btn-icon-ghost--dark btn-icon-ghost--md">
+          <i class="bi bi-arrow-left"></i>
+          Back
+        </button>
+
+        <!-- OUTLINE BUTTON WITH ICON -->
+        <button
+          class="btn-icon-outline btn-icon-outline--primary btn-icon-outline--md"
+        >
+          <i class="bi bi-share"></i>
+          Share
+        </button>
+
+        <button
+          class="btn-icon-outline btn-icon-outline--danger btn-icon-outline--md"
+        >
+          <i class="bi bi-exclamation-triangle"></i>
+          Warning
+        </button>
+
+        <!-- LOADING WITH ICON -->
+        <button
+          class="btn-icon-loading btn-icon-loading--primary btn-icon-loading--md"
+        >
+          <span class="spinner"></span>
+          Loading...
+        </button>
+
+        <button
+          class="btn-icon-loading btn-icon-loading--dark btn-icon-loading--md"
+        >
+          <span class="spinner"></span>
+          Processing
+        </button>
+
+        <!-- ICON + LABEL STACKED (VERTICAL) -->
+        <button class="btn-icon-vertical btn-icon-vertical--primary">
+          <i class="bi bi-cloud-upload"></i>
+          <span>Upload</span>
+        </button>
+
+        <button class="btn-icon-vertical btn-icon-vertical--violet">
+          <i class="bi bi-images"></i>
+          <span>Gallery</span>
+        </button>
+
+        <!-- GRADIENT ICON BUTTON -->
+        <button class="btn-icon-gradient btn-icon-gradient--blue">
+          <i class="bi bi-magic"></i>
+          Magic
+        </button>
+
+        <button class="btn-icon-gradient btn-icon-gradient--fire">
+          <i class="bi bi-lightning-charge-fill"></i>
+          Ignite
+        </button>
+      </div>
+
+      <h3 class="btn-demo__subtitle">Social Buttons</h3>
+      <div class="btn-demo__group">
+        <button class="btn-social btn-social--facebook">
+          <i class="bi bi-facebook"></i> Facebook
+        </button>
+        <button class="btn-social btn-social--twitter">
+          <i class="bi bi-twitter"></i> Twitter
+        </button>
+        <button class="btn-social btn-social--instagram">
+          <i class="bi bi-instagram"></i> Instagram
+        </button>
+        <button class="btn-social btn-social--tiktok">
+          <i class="bi bi-tiktok"></i> TikTok
+        </button>
+        <button class="btn-social btn-social--youtube">
+          <i class="bi bi-youtube"></i> YouTube
+        </button>
+        <button class="btn-social btn-social--whatsapp">
+          <i class="bi bi-whatsapp"></i> WhatsApp
+        </button>
+        <button class="btn-social btn-social--linkedin">
+          <i class="bi bi-linkedin"></i> LinkedIn
+        </button>
+        <button class="btn-social btn-social--github">
+          <i class="bi bi-github"></i> GitHub
+        </button>
+      </div>
+
+      <!-- SPECIAL BUTTONS -->
+      <h3 class="btn-demo__subtitle">Special Buttons</h3>
+      <div class="btn-demo__group">
+        <!-- Code here -->
+      </div>
+    </section>
+  </body>
+</html>

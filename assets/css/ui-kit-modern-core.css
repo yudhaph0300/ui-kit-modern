@@ -1,0 +1,126 @@
+body {
+   font-family: "DM Sans", sans-serif;
+   background-color: #f7f9fa;
+}
+
+.font-primary {
+   font-family: "Bebas Neue", sans-serif;
+}
+
+.font-secondary {
+   font-family: "DM Sans", sans-serif;
+}
+
+.navbar__main-logo {
+   font-family: "DM Sans", sans-serif;
+   font-weight: 600;
+   font-size: 16px;
+}
+
+/* Hero */
+.core__hero {
+   min-height: calc(100vh - 72px);
+   display: flex;
+   flex-direction: column;
+   justify-content: center;
+   align-items: center;
+}
+
+.core__hero-headline {
+   font-family: "Bebas Neue", sans-serif;
+   text-align: center;
+   font-size: clamp(2.5rem, 6vw, 5rem);
+   max-width: 800px;
+   margin-inline: auto;
+   line-height: 1;
+   animation: fadeInUp 0.8s ease-out forwards;
+   opacity: 0;
+   transform: translateY(10px);
+}
+
+.core__hero-subheadline {
+   font-family: "DM Sans", sans-serif;
+   text-align: center;
+   font-size: 18px;
+   max-width: 600px;
+   margin-inline: auto;
+   line-height: 1.3;
+   animation: fadeInUp 0.8s ease-out forwards;
+   opacity: 0;
+   transform: translateY(10px);
+}
+
+.core__hero-cta {
+   animation: fadeInUp 0.8s ease-out forwards;
+   opacity: 0;
+   transform: translateY(10px);
+}
+
+@keyframes fadeInUp {
+   to {
+      opacity: 1;
+      transform: translateY(0);
+   }
+}
+
+
+
+.core__featured__feature-card {
+   border: 1px solid #e5e7eb;
+   border-radius: 10px;
+   background: #ffffff80;
+   transition: all 0.25s ease;
+}
+
+.core__featured__feature-card:hover {
+   border-color: #cccccc;
+   box-shadow: 0 4px 20px rgba(0, 0, 0, 0.05);
+   transform: translateY(-3px);
+}
+
+.core__featured__feature-icon i {
+   font-size: 28px;
+   color: #111827;
+}
+
+.core__featured__feature-title {
+   font-size: 16px;
+   font-weight: 600;
+   color: #111827;
+}
+
+.core__featured__feature-desc {
+   color: #6b7280;
+   font-size: 14px;
+}
+
+.core__showcase__header {
+   text-align: center;
+}
+
+.core__showcase__header-title {
+   font-size: clamp(2rem, 6vw, 4rem);
+   max-width: 800px;
+   margin-inline: auto;
+   line-height: 1;
+}
+
+.core__showcase__header-subtitle {
+   font-family: "DM Sans", sans-serif;
+   text-align: center;
+   font-size: 16px;
+   max-width: 600px;
+   margin-inline: auto;
+   line-height: 1.3;
+}
+
+.core__showcase__group-title {
+   font-weight: 600;
+   font-size: 1rem;
+}
+
+.core__showcase__group-preview {
+   display: flex;
+   gap: 1rem;
+   flex-wrap: wrap;
+}
